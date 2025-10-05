@@ -2460,11 +2460,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\nacho\\Downloads\\Preguntados-master\\Preguntados-master\\Preguntados.csproj",
+      "projectUniqueName": "C:\\Users\\nacho\\OneDrive\\Desktop\\PreguntadOrt\\PreguntadOrt\\Preguntados.csproj",
       "projectName": "Preguntados",
-      "projectPath": "C:\\Users\\nacho\\Downloads\\Preguntados-master\\Preguntados-master\\Preguntados.csproj",
+      "projectPath": "C:\\Users\\nacho\\OneDrive\\Desktop\\PreguntadOrt\\PreguntadOrt\\Preguntados.csproj",
       "packagesPath": "C:\\Users\\nacho\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\nacho\\Downloads\\Preguntados-master\\Preguntados-master\\obj\\",
+      "outputPath": "C:\\Users\\nacho\\OneDrive\\Desktop\\PreguntadOrt\\PreguntadOrt\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\nacho\\AppData\\Roaming\\NuGet\\NuGet.Config"
